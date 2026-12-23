@@ -10,7 +10,7 @@ Designing, architecting, building, and delivering complete software solutions.
 
 ## About Me
 
-I'm a Software Engineer with hands-on experience across the entire software development lifecycle — from requirements analysis and system design to development, deployment, and production maintenance.
+I'm a Software Engineer with hands-on experience across the entire software development lifecycle - from requirements analysis and system design to development, deployment, and production maintenance.
 
 I combine strong full-stack engineering skills with architectural thinking and technical leadership. I enjoy taking ownership of complex projects, making technical decisions, leading development processes, and turning ideas into reliable, maintainable software.
 
@@ -18,11 +18,11 @@ My work spans frontend and backend development, database architecture, API desig
 
 ### What I Bring
 
-- **End-to-End Ownership** — Taking products from initial requirements and specifications all the way to production.
-- **System Architecture** — Designing scalable, maintainable systems and choosing the right technologies and integrations.
-- **Full Stack Engineering** — Building complete applications across frontend, backend, APIs, and databases.
-- **Technical Leadership** — Leading development teams, defining tasks, guiding implementation, and making architectural decisions.
-- **Production Mindset** — Focusing on reliability, performance, security, maintainability, and continuous improvement.
+- **End-to-End Ownership** - Taking products from initial requirements and specifications all the way to production.
+- **System Architecture** - Designing scalable, maintainable systems and choosing the right technologies and integrations.
+- **Full Stack Engineering** - Building complete applications across frontend, backend, APIs, and databases.
+- **Technical Leadership** - Leading development teams, defining tasks, guiding implementation, and making architectural decisions.
+- **Production Mindset** - Focusing on reliability, performance, security, maintainability, and continuous improvement.
 
 ---
 
@@ -96,7 +96,7 @@ A web application designed to manage service requests and coordinate between cus
 **Computer Software Engineering**  
 Analiza Education Center · 2025
 
-**Practical Engineer – Software Engineering**  
+**Practical Engineer - Software Engineering**  
 Bnot Elisheva Seminar
 
 **MAHAT Engineering Diploma**  
